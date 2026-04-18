@@ -1,0 +1,25 @@
+{
+  "plan_name": "My Meal Plan",
+  "created_date": "2026-04-18T13:30:43.779162",
+  "total_recipes": 3,
+  "recipes": [
+    {
+      "id": "52795",
+      "name": "Chicken Handi",
+      "cuisine": "Indian",
+      "category": "Chicken"
+    },
+    {
+      "id": "53358",
+      "name": "Chicken Mandi",
+      "cuisine": "Indian",
+      "category": "Chicken"
+    },
+    {
+      "id": "52956",
+      "name": "Chicken Congee",
+      "cuisine": "Chinese",
+      "category": "Chicken"
+    }
+  ]
+}
